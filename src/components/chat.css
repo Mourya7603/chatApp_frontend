@@ -1,32 +1,141 @@
 .chat-list {
-    border-right: 1px solid #ccc;
-    padding: 10px;
-    width: 200px;
-    float: left;
-  }
-  
-  .chat-user {
-    padding: 10px;
-    cursor: pointer;
-    border-bottom: 1px solid #eee;
-  }
-  
-  .chat-user:hover {
-    background-color: #f0f0f0;
-  }
-  
-  .chat-user.active {
-    background-color: #d0f0d0;
-  }
-  
-  .chat-window {
-    margin-left: 210px;
-    padding: 10px;
-  }
-    
-  .btn-primary{
-    background-color: #daf8cb;
-  }
-  .message-field{
-    min-width: 500px
-  }
+  border-right: 1px solid #ccc;
+  padding: 10px;
+  width: 200px;
+  float: left;
+}
+
+.chat-user {
+  padding: 10px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.chat-user:hover {
+  background-color: #f0f0f0;
+}
+
+.chat-user.active {
+  background-color: #d0f0d0;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.typing-indicator {
+  font-size: 0.8em;
+  color: #666;
+  font-style: italic;
+}
+
+.chat-window {
+  margin-left: 210px;
+  padding: 10px;
+}
+
+.btn-primary{
+  background-color: #daf8cb;
+}
+
+.message-field{
+  min-width: 500px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.message-list {
+  max-height: 400px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.message {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 70%;
+}
+
+.message.sent {
+  background-color: #daf8cb;
+  margin-left: auto;
+  text-align: right;
+}
+
+.message.received {
+  background-color: #f1f0f0;
+}
+
+.message-content {
+  margin-bottom: 5px;
+}
+
+.message-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8em;
+  color: #666;
+}
+
+.timestamp {
+  font-size: 0.7em;
+}
+
+.read-receipt {
+  font-size: 0.9em;
+}
+
+.typing-indicator-bubble {
+  background-color: #f1f0f0;
+  padding: 8px 12px;
+  border-radius: 15px;
+  font-style: italic;
+  color: #666;
+  margin: 5px 0;
+  display: inline-block;
+}
+
+/* Emoji Picker Styles */
+.emoji-picker {
+  position: relative;
+  display: inline-block;
+}
+
+.emoji-toggle {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 1.2em;
+}
+
+.emoji-container {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+  z-index: 1000;
+}
+
+.emoji-option {
+  background: none;
+  border: none;
+  font-size: 1.2em;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.emoji-option:hover {
+  background-color: #f0f0f0;
+  border-radius: 3px;
+}
